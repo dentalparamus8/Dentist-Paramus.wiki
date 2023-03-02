@@ -33,10 +33,13 @@ That's why we decided it was time for an entire new experience: combining treatm
 Our clinic location:
 
 Dentist Paramus
+
 122 E Ridgewood Ave, Paramus, NJ, USA
 
 Email: **[info@dentistparamusnj.com](mailto:info@dentistparamusnj.com)**
+
 Phone: (201) 345-3898
 
 Monday-Friday 9:00 am - 8:00 pm
+
 Saturday 9:00 am - 5:00 pm.
